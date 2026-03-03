@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      fieldset {
+        width: 40%;
+        padding: auto 20px;
+        height: auto;
+        margin-left: 10%;
+        margin-top: 10%;
+        margin-bottom: 10%;
+        margin-right: 10%;
+        font-size: 150%;
+        border-radius: 12px solid darkblue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <form action="Event.php" method="POST">
+        <fieldset>
+          <legend>Registration Form</legend>
+          <label for="fname">First Name:</label>
+          <input
+            type="text"
+            id="fname"
+            name="fname"
+            required
+            minlength="2"
+            maxlength="50"
+            placeholder="Enter your full name"
+          />
+          <br />
+
+          <label for="lname">Last Name:</label>
+          <input
+            type="text"
+            id="lname"
+            name="lname"
+            required
+            minlength="2"
+            maxlength="50"
+            placeholder="Enter your last name"
+          />
+          <br />
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required />
+          <br />
+
+          <label for="pwd">Password:</label>
+          <input
+            type="password"
+            id="pwd"
+            name="pwd"
+            required
+            minlength="4"
+            maxlength="20"
+            placeholder="Enter your password"
+          />
+          <br />
+
+          <label for="gender">Gender:</label>
+          <input type="radio" id="gender" name="gender" value="male" />male
+          <input type="radio" id="gender" name="gender" value="female" />female
+          <br />
+
+          <label for="mail">Email:</label>
+          <input
+            type="text"
+            id="mail"
+            name="mail"
+            required
+            minlength="5"
+            maxlength="50"
+            placeholder="Enter your email"
+          />
+          <br />
+
+          <label for="mobile number">Mobile Number:</label>
+          <input
+            type="text"
+            id="mobile number"
+            name="mobile number"
+            required
+            minlength="10"
+            maxlength="10"
+            placeholder="Enter your mobile number"
+          />
+          <br />
+
+          <label for="college name">College Name:</label>
+          <input
+            type="text"
+            id="college name"
+            name="college name"
+            required
+            minlength="2"
+            maxlength="100"
+            placeholder="Enter your college name"
+          />
+          <br />
+
+          <label for="Department">select a Department:</label>
+          <select>
+            <option value="cse">CSE</option>
+            <option value="ece">ECE</option>
+            <option value="mech">MECH</option>
+            <option value="civil">CIVIL</option>
+            <option value="eee">EEE</option></select
+          ><br />
+
+          <label for="Events">Select Events:</label>
+          <select>
+            <option value="coding">CODING</option>
+            <option value="debugging">DEBUGGING</option>
+            <option value="gaming">GAMING</option>
+            <option value="treasure hunt">TREASURE HUNT</option>
+            <option value="poster making">POSTER MAKING</option>
+            <option value="paper presentation">PAPER PRESENTATION
+            </option></select
+          ><br />
+
+          <label for="Participation">Participation:</label>
+          <input type="radio" name="type" value="Individual" />Individual
+          <input type="radio" name="type" value="Team" />Team<br />
+
+          <label for="id card">ID Card:</label>
+          <input type="file" id="id card" name="id card" /> <br />
+
+          <button type="reset">Reset</button>
+          <button type="submit">Register</button>
+        </fieldset>
+      </form>
+    </div>
+  </body>
+</html>
